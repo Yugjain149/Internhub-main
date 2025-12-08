@@ -15,7 +15,6 @@ import {
   Search,
   Filter,
   Plus,
-  DollarSign,
   CheckCircle,
   XCircle,
   AlertCircle,
@@ -208,18 +207,19 @@ const MyJobs: React.FC = () => {
                   />
                 </div>
               </div>
-              <select
-                id="status-filter"
-                value={statusFilter}
-                onChange={(e) => setStatusFilter(e.target.value as JobStatus | 'all')}
-                aria-label="Filter by job status"
-                className="px-4 py-3 border border-gray-200 dark:border-gray-600 rounded-xl bg-white dark:bg-gray-800 text-gray-900 dark:text-white font-medium focus:ring-2 focus:ring-emerald-500 transition-all"
-              >
-                <option value="all">All Status</option>
-                <option value="active">Active</option>
-                <option value="closed">Closed</option>
-                <option value="draft">Draft</option>
-              </select>
+             <select
+              id="status-filter"
+              value={statusFilter}
+              onChange={(e) => setStatusFilter(e.target.value as JobStatus | 'all')}
+              aria-label="Filter by job status"
+              className="px-4 pr-10 py-3 border border-gray-200 dark:border-gray-600 rounded-xl bg-white dark:bg-gray-800 text-gray-900 dark:text-white font-medium focus:ring-2 focus:ring-emerald-500 transition-all"
+            >
+              <option value="all">All Status</option>
+              <option value="active">Active</option>
+              <option value="closed">Closed</option>
+              <option value="draft">Draft</option>
+            </select>
+
               <Button variant="outline" icon={<Filter className="w-4 h-4" />} className="px-6 rounded-xl font-semibold">
                 More Filters
               </Button>
@@ -295,7 +295,6 @@ const MyJobs: React.FC = () => {
                                 <span className="font-medium">{job.type}</span>
                               </span>
                               <span className="flex items-center gap-2 bg-gray-100 dark:bg-gray-800 px-3 py-2 rounded-lg">
-                                <DollarSign className="w-4 h-4 text-purple-600" />
                                 <span className="font-medium">{salaryDisplay}</span>
                               </span>
                               <span className="flex items-center gap-2 bg-gray-100 dark:bg-gray-800 px-3 py-2 rounded-lg">

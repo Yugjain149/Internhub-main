@@ -643,7 +643,7 @@ const EmployerDashboard: React.FC = () => {
                           </div>
 
                           <div className="flex flex-wrap gap-1">
-                            {applicant.skills.slice(0, 2).map((skill) => (
+                           {applicant.skills.slice(0, 2).map((skill: any) => (
                               <span key={skill} className="px-2 py-0.5 bg-blue-50 dark:bg-blue-900/30 text-xs text-blue-700 dark:text-blue-300 rounded-md font-medium">
                                 {skill}
                               </span>
