@@ -7,7 +7,6 @@ import Input from '../../components/ui/Input';
 import {
   Briefcase,
   MapPin,
-  DollarSign,
   Users,
   Calendar,
   FileText,
@@ -399,14 +398,14 @@ const JobEdit: React.FC = () => {
                       value={jobData.salary.min}
                       onChange={handleInputChange}
                       placeholder="Min (e.g. 500000)"
-                      icon={<DollarSign className="w-4 h-4" />}
+                      icon={<span className="text-sm">₹</span>}
                     />
                     <Input
                       name="salary.max"
                       value={jobData.salary.max}
                       onChange={handleInputChange}
                       placeholder="Max (e.g. 800000)"
-                      icon={<DollarSign className="w-4 h-4" />}
+                      icon={<span className="text-sm">₹</span>}
                     />
                   </div>
                 </div>
@@ -550,7 +549,7 @@ const JobEdit: React.FC = () => {
                       {jobData.location}
                     </span>
                     <span className="flex items-center gap-1 text-gray-600 dark:text-gray-400">
-                      <DollarSign className="w-4 h-4" />
+                    
                       ₹{jobData.salary.min} - ₹{jobData.salary.max}
                     </span>
                     <span className="flex items-center gap-1 text-gray-600 dark:text-gray-400">

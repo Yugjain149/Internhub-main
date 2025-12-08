@@ -17,7 +17,6 @@ import {
   Eye,
   TrendingUp,
   Building2,
-  DollarSign,
   ArrowUpDown,
   ChevronLeft,
   ChevronRight,
@@ -458,7 +457,7 @@ const AppliedJobs: React.FC = () => {
                 <Button 
                   variant="outline" 
                   size="sm"
-                  icon={<DollarSign className="w-4 h-4" />}
+                  icon={<span className="text-lg">₹</span>}
                   onClick={() => handleSort('salary')}
                   className={`border-[#0E1F44] text-[#A8B3CF] hover:bg-[#0CF2B1] hover:text-[#010F2A] ${sortBy === 'salary' ? 'bg-[#0CF2B1] text-[#010F2A] border-[#0CF2B1]' : ''}`}
                 >
@@ -563,7 +562,7 @@ const AppliedJobs: React.FC = () => {
                                 {app.type}
                               </span>
                               <span className="flex items-center gap-1.5 font-semibold text-[#0CF2B1]">
-                                <DollarSign className="w-4 h-4" />
+                              <span className="w-4 h-4 flex items-center justify-center text-base">₹</span>
                                 {app.salary}
                               </span>
                               <span className="flex items-center gap-1.5">

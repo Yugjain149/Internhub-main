@@ -8,7 +8,6 @@ import {
   Search,
   MapPin,
   Building2,
-  DollarSign,
   Briefcase,
   Clock,
   Filter,
@@ -190,16 +189,16 @@ const JobListPage: React.FC = () => {
                   {/* Salary Range */}
                   <div className="pb-6 border-b border-gray-200 dark:border-gray-700">
                     <h4 className="font-semibold text-sm text-gray-900 dark:text-white mb-4 flex items-center gap-2">
-                      <DollarSign className="w-4 h-4 text-primary-600" />
+                     <span className="text-primary-600 text-lg">₹</span>
                       Salary Range
                     </h4>
                     <div className="space-y-3">
                       {[
                         { label: 'All Ranges', value: 'all', icon: '💰' },
-                        { label: 'Under $500', value: '0-500', icon: '💵' },
-                        { label: '$500 - $1000', value: '500-1000', icon: '💵' },
-                        { label: '$1000 - $1500', value: '1000-1500', icon: '💸' },
-                        { label: 'Above $1500', value: '1500+', icon: '💎' },
+                        { label: 'Under ₹500', value: '0-500', icon: '💵' },
+                        { label: '₹500 - ₹1000', value: '500-1000', icon: '💵' },
+                        { label: '₹1000 - ₹1500', value: '1000-1500', icon: '💸' },
+                        { label: 'Above ₹1500', value: '1500+', icon: '💎' },
                       ].map((range) => (
                         <label 
                           key={range.value} 
@@ -424,7 +423,7 @@ const JobListPage: React.FC = () => {
                               </span>
                               <span className="text-gray-300 dark:text-gray-600">|</span>
                               <span className="flex items-center gap-2 font-semibold text-green-600 dark:text-green-400">
-                                <DollarSign className="w-4 h-4" />
+                                
                                 {salaryDisplay}
                               </span>
                             </div>

@@ -8,7 +8,6 @@ import Input from '../../components/ui/Input';
 import {
   Briefcase,
   MapPin,
-  DollarSign,
   Calendar,
   Clock,
   Users,
@@ -186,7 +185,7 @@ const JobDetailPage: React.FC = () => {
                           {job.location}
                         </span>
                         <span className="flex items-center gap-1 text-gray-600 dark:text-gray-400">
-                          <DollarSign className="w-4 h-4" />
+                         
                           {salaryDisplay}
                         </span>
                         {job.experience && (
